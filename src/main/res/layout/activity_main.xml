@@ -13,64 +13,56 @@
         android:textSize="20sp"
         android:textStyle="bold"
         android:gravity="center"
-        android:layout_marginBottom="10dp"/>
+        android:paddingBottom="12dp" />
 
     <EditText
         android:id="@+id/edtNgay"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Bấm chọn ngày làm"
-        android:focusable="false"/>
+        android:hint="Chọn ngày làm việc"
+        android:focusable="false"
+        android:clickable="true" />
 
-    <LinearLayout
+    <EditText
+        android:id="@+id/edtSoGio"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal">
+        android:hint="Số giờ làm (VD: 4.5)"
+        android:inputType="numberDecimal" />
 
-        <EditText
-            android:id="@+id/edtSoGio"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:hint="Số giờ (VD: 4.5)"
-            android:inputType="numberDecimal"/>
-
-        <EditText
-            android:id="@+id/edtDonGia"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="25000"
-            android:hint="Lương/giờ"
-            android:inputType="number"/>
-    </LinearLayout>
+    <EditText
+        android:id="@+id/edtLuongGio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mức lương/giờ (VNĐ)"
+        android:text="25000"
+        android:inputType="number" />
 
     <EditText
         android:id="@+id/edtGhiChu"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Ghi chú (VD: Ca sáng)"/>
+        android:hint="Ghi chú công việc" />
 
     <Button
-        android:id="@+id/btnThem"
+        android:id="@+id/btnLuu"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="LƯU CA LÀM"/>
+        android:text="LƯU CA LÀM"
+        android:layout_marginTop="8dp" />
 
     <TextView
         android:id="@+id/tvTongKet"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Tổng: 0 giờ - 0 VNĐ"
-        android:textSize="17sp"
+        android:textSize="16sp"
         android:textStyle="bold"
-        android:textColor="#D32F2F"
-        android:layout_marginTop="10dp"
-        android:layout_marginBottom="6dp"/>
+        android:paddingVertical="10dp" />
 
     <ListView
-        android:id="@+id/lvDanhSach"
+        android:id="@+id/lvCaLam"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"/>
+        android:layout_height="match_parent" />
 
 </LinearLayout>
