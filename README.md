@@ -4,7 +4,7 @@ Trạng thái: Đã hoàn thành toàn bộ chức năng và kiểm thử trên 
 
  Các chức năng chính:
 - Nhập thông tin ca làm (chọn ngày qua lịch, số giờ làm, mức lương/giờ, ghi chú) và kiểm tra dữ liệu hợp lệ.
-- Lưu trữ dữ liệu cục bộ bằng SQLite (`ChamCong.db`), không mất dữ liệu khi tắt ứng dụng.
+- Lưu trữ dữ liệu cục bộ bằng SQLite (ChamCong.db), không mất dữ liệu khi tắt ứng dụng.
 - Hiển thị danh sách lịch sử ca làm, tự động tính tổng số giờ và tổng tiền lương (VNĐ).
 - Nhấn giữ vào ca làm trên danh sách để xác nhận xóa và tự động cập nhật lại tổng kết.
 
