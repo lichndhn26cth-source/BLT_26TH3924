@@ -1,4 +1,4 @@
-<img width="470" height="948" alt="Screenshot 2026-12-16 201912" src="https://github.com/user-attachments/assets/dfaf822d-f26f-413e-be8a-74962c75d860" /> BTL MÔN LẬP TRÌNH DI ĐỘNG - ỨNG DỤNG CHẤM CÔNG & TÍNH LƯƠNG LÀM THÊM 
+ BTL MÔN LẬP TRÌNH DI ĐỘNG - ỨNG DỤNG CHẤM CÔNG & TÍNH LƯƠNG LÀM THÊM 
 
 Trạng thái: Đã hoàn thành toàn bộ chức năng và kiểm thử trên máy ảo.
 
